@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
-  <meta name="description" content="API docs for the getActions method from the UserPreferencesFood class, for the Dart programming language.">
-  <title>getActions method - UserPreferencesFood class - user_preferences_food library - Dart API</title>
+  <meta name="description" content="API docs for the fromProductType method from the PreferencesPageProjects enum, for the Dart programming language.">
+  <title>fromProductType method - PreferencesPageProjects enum - preferences_page_projects library - Dart API</title>
 
 
   
@@ -25,11 +25,11 @@
   <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
   <ol class="breadcrumbs gt-separated dark hidden-xs">
     <li><a href="../../index.html">smooth_app</a></li>
-    <li><a href="../../pages_preferences_user_preferences_food/">pages&#47;preferences&#47;user_preferences_food.dart</a></li>
-    <li><a href="../../pages_preferences_user_preferences_food/UserPreferencesFood-class.html">UserPreferencesFood</a></li>
-    <li class="self-crumb">getActions method</li>
+    <li><a href="../../pages_food_preferences_preferences_page_projects/">pages&#47;food_preferences&#47;preferences_page_projects.dart</a></li>
+    <li><a href="../../pages_food_preferences_preferences_page_projects/PreferencesPageProjects.html">PreferencesPageProjects</a></li>
+    <li class="self-crumb">fromProductType static method</li>
   </ol>
-  <div class="self-name">getActions</div>
+  <div class="self-name">fromProductType</div>
   <form class="search navbar-right" role="search">
     <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
   </form>
@@ -46,32 +46,38 @@
 <div
     id="dartdoc-main-content"
     class="main-content"
-    data-above-sidebar="pages_preferences_user_preferences_food&#47;UserPreferencesFood-class-sidebar.html"
+    data-above-sidebar="pages_food_preferences_preferences_page_projects&#47;PreferencesPageProjects-enum-sidebar.html"
     data-below-sidebar="">
     <div>
-<h1><span class="kind-method">getActions</span> method 
+<h1><span class="kind-method">fromProductType</span> static method 
 </h1></div>
 
     <section class="multi-line-signature">
       
-<span class="returntype"><a href="https://api.flutter.dev/flutter/dart-core/List-class.html">List</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/widgets/Widget-class.html">Widget</a></span>&gt;</span>?</span>
-<span class="name ">getActions</span>(<wbr>)
+<span class="returntype"><a href="../../pages_food_preferences_preferences_page_projects/PreferencesPageProjects.html">PreferencesPageProjects</a>?</span>
+<span class="name ">fromProductType</span>(<wbr><ol class="parameter-list single-line"> <li><span class="parameter" id="fromProductType-param-productType"><span class="type-annotation"><a href="https://pub.dev/documentation/openfoodfacts/3.32.0/openfoodfacts/ProductType.html">ProductType</a>?</span> <span class="parameter-name">productType</span></span></li>
+</ol>)
 
       
 
     </section>
     
+<section class="desc markdown">
+  <p>Project with the preferences for products of that <code>productType</code>.</p>
+</section>
 
 
     
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
-  <pre class="language-dart"><code class="language-dart">List&lt;Widget&gt;? getActions() =&gt; &lt;Widget&gt;[
-  IconButton(
-    icon: const Icon(Icons.rotate_left),
-    onPressed: () async =&gt; _confirmReset(),
-  ),
-];</code></pre>
+  <pre class="language-dart"><code class="language-dart">static PreferencesPageProjects? fromProductType(ProductType? productType) {
+  for (final PreferencesPageProjects project in values) {
+    if (project.productType == productType) {
+      return project;
+    }
+  }
+  return null;
+}</code></pre>
 </section>
 
 
@@ -85,12 +91,12 @@
 </header>
 <ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
     <li><a href="../../index.html">smooth_app</a></li>
-    <li><a href="../../pages_preferences_user_preferences_food/">user_preferences_food</a></li>
-    <li><a href="../../pages_preferences_user_preferences_food/UserPreferencesFood-class.html">UserPreferencesFood</a></li>
-    <li class="self-crumb">getActions method</li>
+    <li><a href="../../pages_food_preferences_preferences_page_projects/">preferences_page_projects</a></li>
+    <li><a href="../../pages_food_preferences_preferences_page_projects/PreferencesPageProjects.html">PreferencesPageProjects</a></li>
+    <li class="self-crumb">fromProductType static method</li>
 </ol>
 
-    <h5>UserPreferencesFood class</h5>
+    <h5>PreferencesPageProjects enum</h5>
     <div id="dartdoc-sidebar-left-content"></div>
   </div><!--/.sidebar-offcanvas-->
   <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
